@@ -156,6 +156,9 @@ window.CM = {
   // Newest first. "with" credits a collaborator whose account posted it.
   // EDIT ME: "At the falls", "The house" and "The coast" are placeholder titles.
   shorts: [
+    { title: "Go Bulldogs", url: "https://www.instagram.com/reel/DgVUSahMWs-/", cover: "media/shorts/DgVUSahMWs-.jpg" },
+    { title: "Track Day", url: "https://www.instagram.com/reel/DYG0vZ-sTD5/", cover: "media/shorts/DYG0vZ-sTD5.jpg" },
+    { title: "Merry Christmas", url: "https://www.instagram.com/reel/DSsXVTxlJ3z/", cover: "media/shorts/DSsXVTxlJ3z.jpg" },
     { title: "At the falls", url: "https://www.instagram.com/reel/DK5C71lvzQN/", cover: "media/shorts/DK5C71lvzQN.jpg" },
     { title: "Elijah's Cuts", url: "https://www.instagram.com/reel/DK3rBe7OBng/", cover: "media/shorts/DK3rBe7OBng.jpg", with: "@elijahscuts" },
     { title: "The house", url: "https://www.instagram.com/reel/DJ5mD6Axxqe/", cover: "media/shorts/DJ5mD6Axxqe.jpg" },
