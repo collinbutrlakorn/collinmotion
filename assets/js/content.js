@@ -59,6 +59,22 @@ window.CM = {
       feeling: "Going back to the town that raised me, and actually seeing it this time.",
     },
     {
+      title: "The Good Ole Days",
+      youtube: "0v3Hm5Ea9zs",
+      year: "",
+      runtime: "",
+      place: "",
+      feeling: "", // EDIT ME: one line in your own words
+    },
+    {
+      title: "Why doesn't anybody like me",
+      youtube: "nn5NNFzLgLQ",
+      year: "",
+      runtime: "",
+      place: "",
+      feeling: "", // EDIT ME: one line in your own words
+    },
+    {
       title: "The Grass Is (Not) Always Greener",
       youtube: "YpY3vTVp_io",
       year: "",
